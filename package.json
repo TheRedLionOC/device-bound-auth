@@ -51,7 +51,7 @@
     "bun"
   ],
   "devDependencies": {
-    "dpop": "^2.1.2",
+    "dpop": "^2.2.0",
     "mysql2": "^3.24.5",
     "pg": "^8.23.1"
   }
